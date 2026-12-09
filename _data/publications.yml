@@ -16,10 +16,10 @@
   publisher:  'AAAI 2027'
   status:   '(CCF A)'
   place:   'in Montréal, Canada'
-  desc: 'We pioneer the exploration of the class-wise model unlearning for VOT, where the tracker is compelled to forget specified categories while preserving its tracking capability on all other classes. Specifically, We split out a forgetting subset from the complete training dataset. The annotations of the forgetting examples are shrunk to a minimal spatial extent to generate adversarial supervisory signals that actively eradicate the tracker's knowledge of the unlearning objects. Furthermore, we devise a dual-teacher knowledge distillation strategy that simultaneously consolidates tracking accuracy on retained categories and facilitates performance degradation on unlearned ones.'
-  #tags:
-  #  - name: 'site'
-  #    url:  ''  
+  desc: 'We pioneer the exploration of the class-wise model unlearning for VOT, where the tracker is compelled to forget specified categories while preserving its tracking capability on all other classes. Specifically, We split out a forgetting subset from the complete training dataset. The annotations of the forgetting examples are shrunk to a minimal spatial extent to generate adversarial supervisory signals that actively eradicate the tracker knowledge of the unlearning objects. Furthermore, we devise a dual-teacher knowledge distillation strategy that simultaneously consolidates tracking accuracy on retained categories and facilitates performance degradation on unlearned ones.'
+  tags:
+    - name: 'site'
+      url:  ''  
       
 - title: 'TextRSR: Enhanced Arbitrary-Shaped Scene Text Representation via Robust Subspace Recovery'
   #date:  'Jul. 2018'
