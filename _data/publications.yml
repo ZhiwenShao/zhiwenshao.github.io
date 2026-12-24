@@ -20,7 +20,34 @@
   tags:
     - name: 'site'
       url:  ''  
-      
+
+- title: 'Scale-Enhanced and Bidirectional Diffusion for Pluralistic and Cross-Domain Spine Generation'
+  #date:  'Jul. 2018'
+  imgurl: '/images/projects/2026/shao2026scale.png'
+  selected: true
+  authors:
+    - name: <strong>Zhiwen Shao</strong>
+      url:  'https://zhiwenshao.github.io/'
+    - name: Qianwen Dang
+      url:  false
+    - name: Jinyue Hou
+      url:  false  
+    - name: Jingjie Zhou
+      url:  false
+    - name: Yuhu Dai
+      url:  false
+    - name: Wenzhi Zhang
+      url:  false  
+    - name: Chuandong Lang
+      url:  false  
+  publisher:  'Pattern Recognition (PR), 2026'
+  status:   '(CCF B)'
+  #place:   'in Ottawa, Canada'
+  desc: 'We propose a novel spine image generation framework with two key innovations: (i) pluralistic spine generation in natural image domain to augment training data of scoliosis detection deep learning model for wide non-radiographic screening; (ii) natural to X-ray paired image translation to intuitively show spinal structures for patients in remote screening without relying on radiographic imaging. Specifically, we propose a scale-enhanced diffusion model fine-tuning strategy to generate natural images of patient backs with pluralistic scoliosis angles, through learnable and unlearnable  scale factors integrated into U-Net architectures. Besides, we propose a bidirectional diffusion model for cross-domain spine generation, generating X-ray images with curvature-aligned spine shapes directly from natural images without conditional generation.'
+  tags:
+    - name: 'site'
+      url:  ''
+    
 - title: 'TextRSR: Enhanced Arbitrary-Shaped Scene Text Representation via Robust Subspace Recovery'
   #date:  'Jul. 2018'
   imgurl: '/images/projects/2025/shao2025textrsr.png'
